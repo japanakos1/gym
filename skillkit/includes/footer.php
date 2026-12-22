@@ -1,0 +1,1 @@
+<footer><a class="brand footer-brand" href="<?=BASE_URL?>/index.php"><span class="brand-mark">S</span> SKILLKIT<span class="brand-dot">.</span></a><span><?=tr('Το σωστό εργαλείο για κάθε εργασία.','The right tool for every task.')?></span><span>© <?=date('Y')?> SKILLKIT</span></footer></body></html>
